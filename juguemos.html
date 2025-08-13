@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--unión con CSS-->
+    <link rel="stylesheet" href="./style3.css">
+    <!--union con js-->
+    <script src="./JSjuguemos.js" defer></script>
+    <link rel="shortcut icon" href="./imagenes/logo.png" type=”imagen/x-icon”>
+    <title>Proyecto-Final</title>
+</head>
+<body onscroll="mostrarScroll()"> <!--Agrego la funcion del js al body para poder hacer las animaciones del menú y de las opciones-->
+     <!--Menú-->
+    <nav class> <!--Le dejo class para poder agregarle la clase fondoNav para cambiar el fondo del menu-->
+        <!--Monitor Izquierda-->
+        <a href="./index.html">
+            <svg  width="200" height="90" >
+                <rect x="45" y="5" width="80" height="50"  class="monitor1" fill="#767a81de" stroke="#2F3645" stroke-width="2"></rect>
+                <rect x="50" y="10" width="70" height="40"  class="monitor2" fill="#000000" stroke="#2F3645" stroke-width="2"></rect>
+                <rect x="75" y="55" width="20" height="10"  class="monitor1" fill="#767a81de" strok="#2F3645" stroke-width="2"></rect>
+
+                <polygon points="50 70,120 70 ,130 80,40 80" fill="#767a81de" strok="#2F3645" stroke-width="2" class="monitor1" stroke="#2F3645" stroke-width="2"></polygon>
+                <polygon points="55 72,115 72  ,122 78,48 78" fill="#000000" class="monitor2" stroke="#2F3645" ></polygon>
+
+                <line x1="55" y1="19" x2="100" y2="19" stroke="transparent" stroke-width="3" class="codigo"></line>
+                <line x1="55" y1="24" x2="100" y2="24" stroke="transparent" stroke-width="3" class="codigo"></line>
+                <line x1="55" y1="29" x2="70" y2="29" stroke="transparent" stroke-width="3" class="codigo"></line>
+
+                <line x1="55" y1="33" x2="115" y2="33" stroke="transparent" stroke-width="3" class="codigo"></line>
+                <line x1="55" y1="38" x2="115" y2="38" stroke="transparent" stroke-width="3" class="codigo"></line>
+            </svg>
+        </a>
+        
+        <ul class="menu">
+            <li class="itemMenu">
+                <a class="link" href="./historia.html">Historia</a>
+            </li>
+            <li class="itemMenu">
+                <a class="link" href="./juguemos.html">Juguemos</a>
+            </li>
+        </ul>
+    </nav>
+    <header>
+        <h1 class="fondo">JUGUEMOS UN POCO</h1>
+    </header>
+    <!--Juego-->
+    <main>
+        <h2 class="espacio-titulo">Armemos el rompecabezas y veamos que imagen es...</h2>
+        <section>
+            <div id="parteSuperior">
+                <!--Img 1 derecha-->
+                <img class="imagenes" id="img1" src="./imagenes/Rompe1.png" alt="" draggable="true">
+                <!--Cajas-->
+                <div id="cajas">
+                    <!--Caja 1-Img 1-->
+                    <div class="caja cajasH" id="caja1">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                    <!--Caja 2-Img 2-->
+                    <div class="caja cajasH" id="caja2">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                    <!--Caja 3-Img 3-->
+                    <div class="caja cajasH" id="caja3">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                </div >
+                <!--Img 3 izquierda-->
+                <img class="imagenes" id="img2" src="./imagenes/Rompe3.png" alt="" draggable="true">
+            </div>
+            <!--Img 2 abajo-medio-->
+            <div id="parteInferior">
+                <img class="imagenes" id="img3" src="./imagenes/rompe2.png" alt="" draggable="true">
+            </div>
+        </section>
+        <!--Botón para reiniciar-->
+        <button onclick="reinicio()" id="reinicio">Reiniciar</button>
+    </main>
+</body>
+</html>

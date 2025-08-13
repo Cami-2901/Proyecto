@@ -1,0 +1,262 @@
+/*Colores:
+• Color blanco fondo y sombras #FFFFFF;
+• Color azul #2F3645;
+• Color azul con transparencia #2f3645b3;
+• Color azul con transparencia 2 #767a81de;
+• Color sombra gris #808080;
+• Color sombra negra #000000;
+*/
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*General: aplico a todo el sitio*/
+*{
+    font-family: Raleway, sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+/*Nav: Menú*/
+nav{
+    z-index: 4;
+    position: fixed;
+    top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+    transition: background-color 1s;
+}
+
+/*Computadora esquina izquierda*/
+.monitor1{
+    animation-name: parte1;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+.monitor2{
+    animation-name: parte2;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+line.codigo{
+    animation-name: Cod;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    animation-fill-mode: forwards;
+}
+
+/*Menu*/
+.menu{
+    display: flex;
+    width: 300px;
+    justify-content: space-around;
+}
+.itemMenu{
+    list-style-type: none;
+}
+.link{
+    font-size: 1.5em;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-shadow: 1px 1px #808080, 2px 3px #000000;
+}
+/*Clase que utilizo para cuando el usuario scrollea y que el menu se vuelva blanco*/
+.fondoNav{
+    background-color: #FFFFFF;
+}
+.fondoNav>ul>li>a{
+    color: #2F3645;
+    text-shadow: 1px 1px #FFFFFF, 2px 3px #808080;
+}
+
+/*Header*/
+header{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /*Pongo todos las propiedades de estilo de fondo a la vez*/
+    background: url('imagenes/img2.jpg') 50% 0 fixed;
+    background-size: cover;
+     
+}
+header>h1{
+    font-size: calc(3em + 18px);
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+    color:#FFFFFF;
+    text-shadow: 2px 2px #808080, 6px 6px #000000;
+}
+.fondo{
+    background-color: #2f3645b3;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+}
+/*Main*/
+main{
+    padding: 100px 20px;
+    perspective: 800px;
+}
+main>h2{
+    padding: 40px 10px;
+    color: #2F3645;
+    text-shadow: 1px 1px #FFFFFF, 2px 2px #808080;
+    font-size: calc(2em + 18px);
+    font-weight: 500;
+    text-align: center;
+}
+main>section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#parteSuperior{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    height: fit-content;
+}
+.imagenes{
+    width: 200px;
+    height: 350px;
+}
+#img1{
+    transform: rotate(8deg);
+    align-self: flex-start;
+}
+#img2{
+    transform: rotate(-10deg);
+    align-self: flex-start;
+}
+#img3{
+    transform: rotate(93deg);
+}
+#cajas{
+    display:flex;
+    flex-direction: row;
+    gap: 20px;
+    transform: scale(1);
+}
+.cajasH{
+    width: 200px;
+    height: 350px;
+    display: flex;
+    border: 2px solid #000000;
+    background-color: #808080;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#parteInferior{
+    height: 200px;
+}
+#reinicio{
+    display: flex;
+    margin: auto;
+    padding: 10px 100px;
+    border: none;
+    border-radius: 0px;
+    background-color: #2F3645;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+/*Footer*/
+footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+    background-color: #2F3645;
+    padding: 90px;
+}
+
+footer>img{
+   height: 80px;
+}
+footer>h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    text-align: center;
+}
+
+/*Funciones*/
+/*Funciones Computadora (NAV)*/
+@keyframes parte1 {
+    0%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    20%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    30%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    90%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    100%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+}
+@keyframes parte2 {
+    0%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    30%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    40%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    90%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    100%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+}
+@keyframes Cod {
+    0%{
+        stroke: transparent;
+    }    
+    100%{
+        stroke: green;
+    }
+}
+/*Funcion para el juego*/
+@keyframes feliz {
+    50%{
+        transform: translateY(300px) translateZ(300px);
+    }
+    100%{
+        transform: translateY(300px) translateZ(0);
+    }
+}

@@ -1,0 +1,330 @@
+/*Colores:
+• Color blanco fondo y sombras #FFFFFF;
+• Color azul #2F3645;
+• Color azul con transparencia #2f3645b3;
+• Color azul con transparencia 2 #767a81de;
+• Color sombra gris #808080;
+• Color sombra negra #000000;
+*/
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*General: aplico a todo el sitio*/
+*{
+    font-family: Raleway, sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+h2{
+    color: #2F3645;
+    text-shadow: 1px 1px #FFFFFF,2px 2px #808080;
+    font-size: calc(2em + 18px);
+    font-weight: 500;
+    text-align: center;
+}
+
+/*Nav: Menú*/
+nav{
+    z-index: 4;
+    position: fixed;
+    top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+    transition: background-color 1s;
+}
+
+/*Computadora esquina izquierda*/
+.monitor1{
+    animation-name: parte1;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+.monitor2{
+    animation-name: parte2;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+line.codigo{
+    animation-name: Cod;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    animation-fill-mode: forwards;
+}
+
+/*Menu*/
+.menu{
+    display: flex;
+    width: 300px;
+    justify-content: space-around;
+}
+.itemMenu{
+    list-style-type: none;
+}
+.link{
+    font-size: 1.5em;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-shadow: 1px 1px #808080, 2px 3px #000000;
+}
+/*Clase que utilizo para cuando el usuario scrollea y que el menu se vuelva blanco*/
+.fondoNav{
+    background-color: #FFFFFF;
+}
+.fondoNav>ul>li>a{
+    color: #2F3645;
+    text-shadow: 1px 1px #FFFFFF, 2px 3px #808080;
+}
+
+/*Header*/
+header{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /*Pongo todos las propiedades de estilo de fondo a la vez*/
+    background: url('imagenes/historia-programacion.jpg') 50% 0 fixed;
+    background-size: cover;
+}
+header>h1{
+    display: block;
+    font-size: calc(3em + 18px);
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+    color:#FFFFFF;
+    text-shadow: 2px 2px #808080, 6px 6px #000000;
+}
+/*Fondo Azulado de titulo*/
+.fondo{
+    background-color: #2f3645b3;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+}
+
+/*Main*/
+main{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+    padding: 100px 20px;
+    perspective: 800px;
+}
+main>section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding:80px 50px;
+    gap: 20px;    
+    perspective: 800px;
+    perspective-origin: top;
+}
+main>section>div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+}
+main>section>img{
+    width: 50%;
+}
+main>section>div>p{
+    color: #2F3645;
+}
+/*Clases para las animaciones de las fotos*/
+.aparecerFotoUno{
+    animation: IzqFoto 1.5s ease-out 0s 1 normal forwards running;
+}
+.aparecerFotoDos{
+    animation: DerFoto 1.5s ease-out 0s 1 normal forwards running;
+}
+/*Clases para las animaciones de los div*/
+.aparecerDivUno{
+    animation: DerechaDiv 2s ease-out 0s 1 normal forwards running;
+}
+.aparecerDivDos{
+    animation: IzqDiv 2s ease-out 0s 1 normal forwards running;
+}
+
+/*Article*/
+article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0px;
+    gap: 80px;
+}
+article>section{
+    padding: 5px;
+    background-color: #2F3645;
+    width: 70%;
+}
+article>section>video{
+    width: 100%;
+}
+#barra{
+    background-color: #2F3645;
+    border-radius: 10px;
+    padding: 20px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#botonera{
+    display: flex;
+    gap: 20px;
+}
+#play{
+    width: 80px;
+}
+#pausa{
+    width: 80px;
+}
+.botonesVideo{
+    box-shadow: 2px 2px #808080;
+    padding: 10px 15px;
+    text-decoration: none;
+    background-color: #FFFFFF;
+    color: #2F3645;
+    font-weight: 300;
+    border: 1px solid #2F3645;
+}
+#TiempoVideo{
+    padding-right: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #FFFFFF;
+}
+
+/*Footer*/
+footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+    background-color: #2F3645;
+    padding: 90px;
+}
+
+footer>img{
+   height: 80px;
+}
+footer>h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    text-align: center;
+}
+
+/*Funciones*/
+/*Funciones Computadora (NAV)*/
+@keyframes parte1 {
+    0%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    20%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    30%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    90%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    100%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+}
+@keyframes parte2 {
+    0%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    30%{
+        transform: translate(0,-10px);
+        opacity: 0;
+    }
+    40%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    90%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    100%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+}
+@keyframes Cod {
+    0%{
+        stroke: transparent;
+    }    
+    100%{
+        stroke: green;
+    }
+}
+/*Funciones para el Main*/
+/*Funciones para las fotos*/
+@keyframes IzqFoto {
+    0%{
+        transform: translateZ(500px) translateX(-500px);
+        visibility: visible;
+    }
+    100%{
+        transform: translateZ(0px);
+        visibility: visible;
+    }
+}
+@keyframes DerFoto {
+    0%{
+        transform: translateZ(500px) translateX(500px);
+        visibility: visible;
+    }
+    100%{
+        transform: translateZ(0px);
+        visibility: visible;
+    } 
+}
+/*Funciones para los divs*/
+@keyframes DerechaDiv {
+    0%{
+        transform: translateZ(-500px) translateX(500px) rotateY(-45deg);
+        visibility: visible;
+    }
+    100%{
+        transform: translateZ(0px);
+        visibility: visible;
+    }
+}
+@keyframes IzqDiv {
+    0%{
+        transform: translateZ(-500px) translateX(-500px) rotateY(45deg);
+        visibility: visible;
+    }
+    100%{
+        transform: translateZ(0px);
+        visibility: visible;
+    }
+}
